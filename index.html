@@ -1,0 +1,195 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>株式会社 太陽モータース</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0;padding:0}:root{--red:#b02020;--dark:#141414;--gold:#c8860a;--ink:#1a1a1a;--cream:#f0f0f2;--muted:#5a5a6a;--bdr:#c8c8d0}html{scroll-behavior:smooth}body{font-family:'Noto Sans JP',sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}a{color:inherit;text-decoration:none}
+nav{background:var(--dark);padding:0 1.2rem;display:flex;align-items:center;justify-content:space-between;position:fixed;top:0;left:0;right:0;z-index:1000;height:60px;border-bottom:2px solid rgba(176,32,32,.6)}
+.nl{color:#fff;font-family:'Noto Serif JP',serif;font-size:.9rem;letter-spacing:.04em;display:flex;align-items:center;gap:.5rem}.nl span{color:#d0e0f0}
+.nr{display:flex;gap:1.2rem}.nr a{color:rgba(255,255,255,.75);font-size:.78rem;font-weight:600;transition:color .15s}.nr a:hover{color:#d0e0f0}
+.hero-slider{position:relative;width:100vw;height:56.25vw;z-index:0;overflow:hidden}
+.slide{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .9s ease}.slide.active{opacity:1}
+.slide-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.3),rgba(0,0,0,.7))}
+.slide-cap{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Noto Serif JP',serif;font-size:clamp(1.1rem,3.5vw,2.2rem);letter-spacing:.08em;text-align:center;padding:1.5rem;text-shadow:0 2px 20px rgba(0,0,0,.6);z-index:2;line-height:1.6}
+.hf{position:relative;z-index:10;height:56.25vw;max-height:90vh;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:4rem;text-align:center;pointer-events:none;padding-left:1rem;padding-right:1rem}
+.hc{color:#fff;font-family:'Noto Serif JP',serif;font-size:clamp(1.2rem,4vw,2.4rem);letter-spacing:.08em;text-shadow:0 3px 20px rgba(0,0,0,.7);margin-bottom:1rem;line-height:1.5}
+.hs{color:rgba(255,255,255,.8);font-size:.82rem;margin-bottom:1.2rem}
+.hbgs{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-bottom:1.4rem}
+.hbg{padding:4px 12px;background:rgba(176,32,32,.85);color:#fff;font-size:.72rem;font-weight:700;border-radius:2px}
+.hb{pointer-events:all;display:inline-block;background:var(--red);color:#fff;padding:.8rem 1.6rem;font-size:.85rem;font-weight:700;letter-spacing:.04em;border-radius:4px;margin:.25rem;transition:background .15s}.hb:hover{background:#8a1818}
+.hb2{pointer-events:all;display:inline-block;background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6);padding:.78rem 1.4rem;font-size:.85rem;font-weight:600;border-radius:4px;margin:.25rem}
+.mc{position:relative;z-index:10;background:#fff;margin-top:0}
+section{padding:3.5rem 1.2rem}.ct{max-width:1080px;margin:0 auto}
+.sh{text-align:center;margin-bottom:2.5rem}.se{display:block;font-size:.68rem;letter-spacing:.2em;color:var(--gold);font-weight:700;margin-bottom:.4rem}
+.st{font-family:'Noto Serif JP',serif;font-size:clamp(1.2rem,4vw,1.8rem);font-weight:700;color:var(--dark);display:block;margin-bottom:.2rem}
+.sd{width:36px;height:2px;background:var(--gold);margin:.8rem auto}
+.bcr{background:var(--cream)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.is{background:var(--dark);padding:.8rem 1.2rem;border-bottom:1px solid rgba(176,32,32,.4)}
+.is .ct{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center}
+.ii{text-align:center;color:#fff;padding:.3rem .5rem}.ilb{font-size:.65rem;opacity:.6;letter-spacing:.08em;margin-bottom:.2rem}.ivl{font-size:.85rem;font-weight:700}
+.am{background:#fff;border-left:4px solid var(--gold);padding:1.2rem;font-size:.88rem;line-height:2;color:var(--muted);margin-bottom:1rem;white-space:pre-line}
+.at{width:100%;border-collapse:collapse;font-size:.85rem}.at td{padding:.65rem .7rem;border-bottom:1px solid var(--bdr);vertical-align:top}.at td:first-child{width:6em;font-weight:700;color:var(--dark);white-space:nowrap}
+.str-card{background:#fff;border-top:2px solid var(--red);border-radius:2px;padding:1.1rem;box-shadow:0 2px 10px rgba(176,32,32,.07)}.si2{font-size:1rem;color:var(--gold);margin-bottom:.4rem}.str-card h3{font-size:.88rem;font-weight:700;color:var(--dark);margin-bottom:.3rem}.str-card p{font-size:.8rem;color:var(--muted);line-height:1.8}
+.svc-card{background:#fff;border-radius:4px;padding:1.2rem;box-shadow:0 2px 14px rgba(176,32,32,.07);display:flex;gap:.8rem;align-items:flex-start;border-left:3px solid var(--red)}
+.svc-icon{font-size:2rem;flex-shrink:0}.svc-body{flex:1}.svc-cat{font-size:.7rem;color:var(--gold);font-weight:700;letter-spacing:.04em;margin-bottom:.25rem}.svc-body h3{font-size:.92rem;font-weight:700;color:var(--dark);margin-bottom:.35rem}
+.svc-meta{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:.35rem;align-items:center}
+.svc-price{font-family:'Noto Serif JP',serif;font-size:.98rem;font-weight:700;color:var(--red)}.svc-time{font-size:.75rem;color:var(--muted)}
+.svc-body p{font-size:.82rem;color:var(--muted);line-height:1.8}
+.flow-card{display:flex;gap:1rem;align-items:flex-start;background:#fff;border-radius:4px;padding:1.1rem;box-shadow:0 2px 8px rgba(176,32,32,.06);border-left:3px solid var(--red)}
+.flow-num{min-width:36px;height:36px;background:var(--red);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Noto Serif JP',serif;font-size:1rem;font-weight:700;flex-shrink:0}
+.flow-card h3{font-size:.9rem;font-weight:700;color:var(--dark);margin-bottom:.25rem}.flow-card p{font-size:.82rem;color:var(--muted);line-height:1.8}
+.wk-card{background:#fff;border-radius:4px;padding:1.3rem;box-shadow:0 2px 12px rgba(176,32,32,.07);border-top:2px solid var(--gold)}
+.wk-title{font-family:'Noto Serif JP',serif;font-size:.92rem;font-weight:700;color:var(--dark);margin-bottom:.4rem}
+.wk-detail{font-size:.82rem;color:var(--muted);line-height:1.8;margin-bottom:.4rem}
+.wk-voice{font-size:.8rem;color:#5a5a6a;font-style:italic;background:#f8f4e8;padding:.55rem .75rem;border-radius:2px;border-left:2px solid var(--gold)}
+.stf-card{background:#fff;border-radius:4px;padding:1.5rem;text-align:center;box-shadow:0 2px 14px rgba(176,32,32,.07);border-top:2px solid var(--red)}
+.stf-role{font-size:.72rem;color:var(--gold);font-weight:700;letter-spacing:.04em;margin-bottom:.2rem}
+.stf-name{font-family:'Noto Serif JP',serif;font-size:.95rem;font-weight:700;color:var(--dark);margin-bottom:.4rem}
+.stf-cert{font-size:.76rem;color:var(--muted);line-height:1.7;margin-bottom:.5rem}
+.stf-bio{font-size:.8rem;color:var(--muted);line-height:1.9}
+.rb{background:var(--dark);color:#fff;border-radius:4px;padding:2rem;max-width:680px;margin:0 auto;text-align:center}
+.rt{font-family:'Noto Serif JP',serif;font-size:1.3rem;color:#d0e0f0;margin-bottom:1rem}
+.bi{padding-bottom:2rem;margin-bottom:2rem;border-bottom:1px solid var(--bdr)}
+.bd{font-size:.78rem;color:var(--gold);font-weight:700;margin-bottom:.35rem}
+.bt{font-family:'Noto Serif JP',serif;font-size:1rem;font-weight:700;color:var(--dark);margin-bottom:.45rem}
+.bb{font-size:.85rem;color:var(--muted);line-height:1.9}
+.cm{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.8rem}
+.cmc{background:#fff;border-top:3px solid var(--red);border-radius:4px;padding:1.2rem;text-align:center;box-shadow:0 2px 10px rgba(176,32,32,.06)}
+.ci{font-size:1.6rem;margin-bottom:.4rem}.cl{font-size:.78rem;font-weight:700;color:var(--dark);margin-bottom:.2rem}.cv{font-size:.95rem;font-weight:700}
+form{display:flex;flex-direction:column;gap:.8rem;max-width:640px;margin:0 auto}
+form input,form textarea,form select{padding:.85rem 1rem;border:1.5px solid var(--bdr);border-radius:4px;font-size:16px;font-family:inherit;background:var(--cream);color:var(--ink);-webkit-appearance:none;appearance:none}
+form input:focus,form textarea:focus,form select:focus{outline:none;border-color:var(--red)}
+form textarea{min-height:120px;resize:vertical}
+.fb{background:var(--red);color:#fff;border:none;padding:1rem;font-size:.9rem;font-weight:700;cursor:pointer;letter-spacing:.04em;border-radius:4px;min-height:50px}.fb:hover{background:var(--dark)}
+.tel-btn{display:block;background:var(--dark);color:#fff;border-radius:4px;padding:.9rem;text-align:center;font-weight:700;font-size:1.1rem;margin-bottom:.5rem;letter-spacing:.04em}
+footer{background:var(--dark);color:rgba(255,255,255,.6);padding:3rem 1.2rem;text-align:center;border-top:2px solid rgba(176,32,32,.4)}
+.fn{font-family:'Noto Serif JP',serif;font-size:1rem;color:#fff;letter-spacing:.04em;margin-bottom:1rem}
+footer p{font-size:.78rem;margin:.25rem 0}.fc{margin-top:1.5rem;font-size:.7rem;opacity:.35}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}.rv.visible{opacity:1;transform:none}
+@media(max-width:768px){.g2,.cm{grid-template-columns:1fr}.nr{display:none}section{padding:3rem 1rem}.hf{padding-bottom:3rem}}
+
+/* ===== スマホ対応 by YUSHIRO STUDIO ===== */
+.nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:6px;background:none;border:none;}
+.nav-toggle span{display:block;width:22px;height:2px;background:currentColor;border-radius:2px;transition:all .25s;}
+.nav-toggle.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px);}
+.nav-toggle.open span:nth-child(2){opacity:0;}
+.nav-toggle.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px);}
+.nav-mobile{display:none;position:fixed;top:60px;left:0;right:0;z-index:998;flex-direction:column;padding:1rem 1.5rem 1.5rem;}
+.nav-mobile.open{display:flex;}
+.nav-mobile a{padding:.7rem 0;border-bottom:1px solid rgba(255,255,255,.15);font-size:.95rem;font-weight:600;}
+@media(max-width:768px){
+nav{padding:0 1rem!important;}
+.nav-links{display:none!important;}
+.nav-toggle{display:flex!important;}
+.hero,.about-grid,.template-intro,.contact-inner,[style*="grid-template-columns:1fr 1fr"]{grid-template-columns:1fr!important;}
+.grid3,.grid4,.reasons-grid,.plans-grid,.works-grid,.templates-grid,.str-grid,.menu-grid,.case-grid{grid-template-columns:1fr!important;}
+.flow-steps{grid-template-columns:1fr 1fr!important;}
+.flow-steps::before{display:none!important;}
+.step-card{flex-direction:column!important;gap:1rem!important;}
+h1,.hero-title,.hero-catch,.sec-ja{font-size:clamp(1.4rem,5vw,2.2rem)!important;}
+h2,.plan-name{font-size:clamp(1rem,4vw,1.4rem)!important;}
+section{padding:3rem 1.2rem!important;}
+.hero-wood-panel,.hero-left{padding:3rem 1.2rem!important;}
+.hero-right{padding:2.5rem 1.2rem!important;}
+.contact-form-wrap,[class*="form-wrap"]{padding:1.5rem!important;}
+table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;}
+input,textarea,select{font-size:16px!important;}
+}
+@media(max-width:600px){
+.flow-steps{grid-template-columns:1fr!important;}
+}
+
+
+.ys-nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;
+padding:6px;background:none;border:none;z-index:1001;}
+.ys-nav-toggle span{display:block;width:22px;height:2px;
+background:currentColor;border-radius:2px;transition:all .25s;}
+.ys-nav-toggle.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px);}
+.ys-nav-toggle.open span:nth-child(2){opacity:0;}
+.ys-nav-toggle.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px);}
+.ys-nav-mobile{display:none;position:fixed;top:60px;left:0;right:0;
+background:rgba(250,246,240,.98);z-index:999;flex-direction:column;
+padding:1rem 1.5rem 1.5rem;border-bottom:2px solid rgba(0,0,0,.1);}
+.ys-nav-mobile.open{display:flex;}
+.ys-nav-mobile a{padding:.75rem 0;border-bottom:1px solid rgba(0,0,0,.08);
+font-size:.95rem;font-weight:600;}
+@media(max-width:768px){
+  .ys-nav-toggle{display:flex!important;}
+}
+</style></head><body>
+<nav><div class="nl"><span>🚗</span>株式会社 太陽モータース</div><div class="nr"><a href="#about">お店について</a><a href="#services">サービス</a><a href="#works">実績</a><a href="#staff">スタッフ</a><a href="#blog">お知らせ</a><a href="#contact">お問い合わせ</a></div>
+  <button class="ys-nav-toggle" id="ysNavToggle" aria-label="メニュー"><span></span><span></span><span></span></button>
+</nav>
+<div class="ys-nav-mobile" id="ysNavMobile">
+  <a href="#about" onclick="ysCloseMenu()">お店について</a>
+  <a href="#services" onclick="ysCloseMenu()">サービス</a>
+  <a href="#works" onclick="ysCloseMenu()">実績</a>
+  <a href="#staff" onclick="ysCloseMenu()">スタッフ</a>
+  <a href="#blog" onclick="ysCloseMenu()">お知らせ</a>
+  <a href="#contact" onclick="ysCloseMenu()">お問い合わせ</a>
+</div>
+
+<div class="hero-slider"><div class="slide active" style="background-color:#141414"><div class="slide-overlay"></div><div class="slide-cap">苫小牧で車を買うなら、信頼の太陽モータース</div></div><div class="slide" style="background-color:#1e0e0e"><div class="slide-overlay"></div><div class="slide-cap">車検・整備・中古車販売 なんでもご相談</div></div><div class="slide" style="background-color:#0e1e1e"><div class="slide-overlay"></div><div class="slide-cap">地域に根ざした安心のカーライフサポート</div></div></div>
+<div class="hf">
+  <p class="hc">苫小牧で車を買うなら、信頼の太陽モータース</p>
+  <p class="hs">株式会社 太陽モータース / 北海道苫小牧市あけぼの町3丁目6-4</p>
+  <div class="hbgs"><span class="hbg">車検</span><span class="hbg">一般整備</span><span class="hbg">中古車販売</span><span class="hbg">板金・塗装</span><span class="hbg">タイヤ交換</span><span class="hbg">オイル交換</span></div>
+  <div style="pointer-events:all"><a href="#contact" class="hb">📞 お問い合わせ・予約</a><a href="#services" class="hb2">サービスを見る</a></div>
+</div>
+<div class="is"><div class="ct">
+  <div class="ii"><div class="ilb">📞 TEL</div><div class="ivl"><a href="tel:0144571011" style="color:#fff">0144-57-1011</a></div></div>
+  <div class="ii"><div class="ilb">🕐 営業時間</div><div class="ivl">9:00〜18:00</div></div>
+  <div class="ii"><div class="ilb">📍 アクセス</div><div class="ivl">国道36号沿い・駐車場完備</div></div>
+  
+</div></div>
+<div class="mc">
+<section id="about" class="bcr"><div class="ct"><div class="sh rv"><span class="se">ABOUT</span><span class="st">お店について</span><div class="sd"></div></div>
+<div class="g2 rv"><div><div class="am">地域に根ざした安心のカーライフサポートを目指しています。車検から日常のメンテナンスまで、何でもお気軽にご相談ください。</div><div class="g3" style="margin-top:1rem"><div class="str-card"><div class="si2">✦</div><h3>地域密着30年の信頼</h3><p>長年にわたり苫小牧の地域に根ざし、多くのお客様の愛車をサポートしてきました。</p></div><div class="str-card"><div class="si2">✦</div><h3>丁寧な説明と明朗会計</h3><p>作業内容・費用を分かりやすくご説明します。追加費用が発生する場合は必ずご連絡します。</p></div><div class="str-card"><div class="si2">✦</div><h3>迅速対応</h3><p>お急ぎの場合もご相談ください。できる限り迅速に対応いたします。</p></div><div class="str-card"><div class="si2">✦</div><h3>代車無料貸し出し</h3><p>車検・整備中は代車を無料でご用意します。お気軽にお申し付けください。</p></div><div class="str-card"><div class="si2">✦</div><h3>当日・即日対応</h3><p>最短当日の対応が可能なケースもあります。</p></div></div></div>
+<div><table class="at">
+<tr><td>店名</td><td>株式会社 太陽モータース</td></tr>
+
+<tr><td>代表</td><td>—</td></tr>
+
+<tr><td>所在地</td><td>北海道苫小牧市あけぼの町3丁目6-4</td></tr>
+<tr><td>電話</td><td><a href="tel:0144571011" style="color:var(--red);font-weight:700">0144-57-1011</a></td></tr>
+
+<tr><td>営業時間</td><td>9:00〜18:00</td></tr>
+
+
+</table></div></div></div></section>
+
+<section id="services"><div class="ct"><div class="sh rv"><span class="se">SERVICES & PRICE</span><span class="st">サービスメニュー・料金</span><div class="sd"></div></div>
+<div style="display:flex;flex-direction:column;gap:.9rem;max-width:760px;margin:0 auto" class="rv"><div class="svc-card"><div class="svc-icon">🔧</div><div class="svc-body"><div class="svc-cat">車検</div><h3>車検</h3><div class="svc-meta"><span class="svc-price">軽自動車：¥39,800〜 / 普通車：¥49,800〜</span> <span class="svc-time">⏱ 最短1日</span></div><p>法定費用込みの明朗会計。代車無料貸し出し。お客様のご都合に合わせた日程でご対応します。</p></div></div><div class="svc-card"><div class="svc-icon">🔩</div><div class="svc-body"><div class="svc-cat">整備</div><h3>点検整備</h3><div class="svc-meta"><span class="svc-price">要お見積もり</span> <span class="svc-time">⏱ 要相談</span></div><p>定期点検から一般整備まで対応。気になる症状はお気軽にご相談ください。</p></div></div><div class="svc-card"><div class="svc-icon">🛢</div><div class="svc-body"><div class="svc-cat">メンテナンス</div><h3>オイル交換</h3><div class="svc-meta"><span class="svc-price">¥3,300〜（オイル代別）</span> <span class="svc-time">⏱ 約30分</span></div><p>各メーカー純正・指定オイルに対応。フィルター交換も同時作業でお得です。</p></div></div><div class="svc-card"><div class="svc-icon">🛞</div><div class="svc-body"><div class="svc-cat">タイヤ</div><h3>タイヤ交換（4本）</h3><div class="svc-meta"><span class="svc-price">¥3,300〜（持込み可）</span> <span class="svc-time">⏱ 約30〜60分</span></div><p>国産・海外メーカー各種タイヤに対応。スタッドレスへの履き替えも承ります。</p></div></div><div class="svc-card"><div class="svc-icon">🎨</div><div class="svc-body"><div class="svc-cat">板金</div><h3>板金塗装</h3><div class="svc-meta"><span class="svc-price">要お見積もり</span> <span class="svc-time">⏱ 要相談</span></div><p>小さなキズ・ヘコミから大きなダメージまで対応。保険修理もご相談ください。</p></div></div><div class="svc-card"><div class="svc-icon">🛡</div><div class="svc-body"><div class="svc-cat">保険</div><h3>保険相談</h3><div class="svc-meta"><span class="svc-price">無料相談</span> <span class="svc-time">⏱ 30分〜</span></div><p>自動車保険の見直し・新規加入のご相談を承ります。お気軽にどうぞ。</p></div></div></div>
+<div style="margin-top:3rem"><div class="sh" style="margin-bottom:1.5rem"><span class="se">FLOW</span><span class="st">車検・整備の流れ</span><div class="sd"></div></div><div style="max-width:700px;margin:0 auto;display:flex;flex-direction:column;gap:.9rem"><div class="flow-card"><div class="flow-num">1</div><div><h3>STEP 1 ご予約・お問い合わせ</h3><p>お電話またはメールでご予約ください。お車の種類・年式・ご希望日をお知らせください。</p></div></div><div class="flow-card"><div class="flow-num">2</div><div><h3>STEP 2 ご入庫・点検</h3><p>ご来店いただきお車をお預かりします。代車をご希望の方はお申し付けください。</p></div></div><div class="flow-card"><div class="flow-num">3</div><div><h3>STEP 3 整備・車検ライン</h3><p>法定点検・整備・車検ラインを通します。追加整備が発生した場合は必ずご連絡します。</p></div></div><div class="flow-card"><div class="flow-num">4</div><div><h3>STEP 4 完了・お引渡し</h3><p>整備完了後にご連絡します。明細書・整備記録簿をお渡しして完了です。</p></div></div></div></div></div></section>
+
+<section id="works" class="bcr"><div class="ct"><div class="sh rv"><span class="se">ACHIEVEMENTS</span><span class="st">実績・お客様の声</span><div class="sd"></div></div><div class="g3 rv"><div class="wk-card"><h3 class="wk-title">年間車検実績</h3><p class="wk-detail">地域のお客様を中心に多数の車検実績。軽自動車からミニバンまで幅広く対応しています。</p><div class="wk-voice">💬 毎年お願いしています。丁寧な説明と明朗会計が安心です。（40代・男性）</div></div><div class="wk-card"><h3 class="wk-title">スタッドレスタイヤ交換</h3><p class="wk-detail">毎年10〜12月はスタッドレスへの履き替えをお急ぎの方が多いため、予約をお勧めします。</p><div class="wk-voice">💬 持込みタイヤでも嫌な顔せず対応してくれました。（30代・女性）</div></div><div class="wk-card"><h3 class="wk-title">中古車販売</h3><p class="wk-detail">厳選した中古車を常時在庫。ご希望の車種・予算に合わせてご提案します。</p><div class="wk-voice">💬 希望の条件で探してもらい、とても満足しています。（50代・男性）</div></div></div></div></section>
+
+<section id="staff"><div class="ct"><div class="sh rv"><span class="se">STAFF</span><span class="st">スタッフ紹介</span><div class="sd"></div></div><div class="g3 rv"><div class="stf-card"><div style="width:100px;height:100px;border-radius:50%;background:linear-gradient(135deg,#141414,#b02020);margin:0 auto 1rem;display:flex;align-items:center;justify-content:center;font-size:2.5rem">👤</div><div class="stf-role">代表</div><div class="stf-name"></div><p class="stf-bio"></p></div></div></div></section>
+
+<section id="blog" class="bcr"><div class="ct"><div class="sh rv"><span class="se">NEWS & BLOG</span><span class="st">お知らせ・ブログ</span><div class="sd"></div></div><div style="max-width:800px;margin:0 auto"><div class="bi"><p class="bd">2025-10-01</p><h4 class="bt">【スタッドレスタイヤ交換】早期予約受付中！</h4><p class="bb">北海道の冬に備えて、スタッドレスへの早めの履き替えをお勧めします。お早めにご予約ください。</p></div></div></div></section>
+
+
+
+<section id="contact" class="bcr"><div class="ct"><div class="sh rv"><span class="se">CONTACT</span><span class="st">お問い合わせ・査定依頼</span><div class="sd"></div></div>
+<div style="max-width:680px;margin:0 auto"><div class="cm rv">
+<div class="cmc"><div class="ci">📞</div><div class="cl">お電話</div><div class="cv"><a href="tel:0144571011" style="color:var(--red)">0144-57-1011</a></div><p style="font-size:.73rem;color:var(--muted);margin-top:.3rem">9:00〜18:00</p></div>
+<div class="cmc"><div class="ci">📩</div><div class="cl">Webお問い合わせ</div><div class="cv" style="font-size:.83rem;color:var(--muted)">下記フォームよりどうぞ</div></div>
+</div><div class="rv"><form onsubmit="alert('お問い合わせありがとうございます。確認後ご連絡いたします。');return false;"><input type="text" name="お名前" placeholder="お名前 *" required><input type="tel" name="電話番号" placeholder="電話番号 *" required><input type="email" name="メールアドレス" placeholder="メールアドレス"><input type="text" name="車種・年式" placeholder="車種・年式（例：トヨタ プリウス 2020年式）"><select name="ご用件"><option value="">--- ご用件 ---</option><option>車検の予約</option><option>中古車の在庫確認</option><option>買取査定</option><option>エンジンオイル交換</option><option>タイヤ交換</option><option>板金・塗装の見積もり</option><option>一般整備・修理</option><option>保険相談</option><option>その他</option></select><textarea name="ご要望・症状" placeholder="ご要望・お問い合わせ内容など"></textarea><button type="submit" class="fb">送信する</button></form></div></div></div></section>
+
+<footer><div class="fn">🚗 株式会社 太陽モータース</div><p>北海道苫小牧市あけぼの町3丁目6-4</p><p>TEL: <a href="tel:0144571011" style="color:rgba(255,255,255,.8)">0144-57-1011</a></p><p>9:00〜18:00</p><div class="fc">&copy; 2026 株式会社 太陽モータース All Rights Reserved.</div></footer>
+</div><script>const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible');}),{threshold:.1});document.querySelectorAll('.rv').forEach(el=>obs.observe(el));var _si=0,_ss=document.querySelectorAll('.slide');function _sn(){_ss[_si].classList.remove('active');_si=(_si+1)%_ss.length;_ss[_si].classList.add('active');}setInterval(_sn,4000);</script>
+<script>
+(function(){
+  var t=document.getElementById("ysNavToggle");
+  var m=document.getElementById("ysNavMobile");
+  if(!t||!m) return;
+  t.addEventListener("click",function(){
+    t.classList.toggle("open");
+    m.classList.toggle("open");
+  });
+  window.ysCloseMenu=function(){
+    t.classList.remove("open");
+    m.classList.remove("open");
+  };
+})();
+</script>
+</body></html>
